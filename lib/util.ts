@@ -1,0 +1,1 @@
+export function iif<T>(cond: any, a: T, b: T){ return cond ? a : b; }
